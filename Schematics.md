@@ -1,4 +1,3 @@
-# Schematics
 Schematics are the blueprints SimpleSkyblock uses to generate islands. The following are the items in the structure.yml file.
 
 | Item   | Description                                                                                                                                                                   |
