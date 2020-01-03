@@ -1,4 +1,3 @@
-# Mechanics for SimpleSkyblock
 All mechanics can be disabled by disabling "USE_CUSTOM_MECHANICS" in the config.yml of your server. Following this are a list of all the custom mechanics and their technical specifications.
 ## Blast Processing
 Blast processing is one of my favorite mechanics for SimpleSkyblock. It allows users to get more materials, but it also introduces a new challenge. Following is a table of the blasting blocks and outcomes.
